@@ -1,3 +1,6 @@
+meta: config/boards/hellen_meta.h
+
+
 pins:
   - id: B14
     class: outputs
